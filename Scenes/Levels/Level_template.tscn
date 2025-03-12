@@ -1,6 +1,7 @@
-[gd_scene load_steps=5 format=3 uid="uid://5aby6u28a7xv"]
+[gd_scene load_steps=6 format=3 uid="uid://5aby6u28a7xv"]
 
 [ext_resource type="PackedScene" uid="uid://ikfkgv32chhi" path="res://Scenes/Objects/Plane.tscn" id="1_klhja"]
+[ext_resource type="PackedScene" uid="uid://bg1n4klcev2te" path="res://Assets/Source Files/FBX/SM_Env_Mountains_Grass_01.fbx" id="2_ujbk4"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_klhja"]
 
@@ -18,9 +19,13 @@ ambient_light_color = Color(0.509286, 0.509286, 0.509286, 1)
 environment = SubResource("Environment_klhja")
 
 [node name="Plane" parent="." instance=ExtResource("1_klhja")]
+normal_speed = 50.0
+
+[node name="Camera3D2" type="Camera3D" parent="Plane"]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 1.6469, -7.91396)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, -0.195347, 0.980734, 0, -0.980734, -0.195347, 0, 9.68104, 0)
 
-[node name="Camera3D2" type="Camera3D" parent="."]
-transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 1.6469, -7.91396)
+[node name="SM_Env_Mountains_Grass_01" parent="." instance=ExtResource("2_ujbk4")]
+transform = Transform3D(10000, 0, 0, 0, 10000, 0, 0, 0, 10000, 0, -617.765, 0)

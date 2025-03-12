@@ -1,6 +1,44 @@
-extends Node3D
+extends CharacterBody3D
 class_name PlaneObject
 
+@export var normal_speed : float = 100
+
+func _ready() -> void:
+	pass
+
+func _process(delta):
+	move_forward(delta)
+	rotate_plane(delta)
+
+func move_forward(delta):
+	# Get the forward direction (Z-axis) in local space
+	var forward_direction = transform.basis.z.normalized()  # Negative because in Godot, Z points backward by default
+
+	# Set the velocity to move forward
+	velocity = forward_direction * normal_speed  # Move the character forward at the defined speed
+
+	# Apply the velocity to the CharacterBody3D
+	move_and_slide()
+
+func rotate_plane(delta):
+	var acc = Input.get_accelerometer()
+	var grav = Input.get_gravity()
+	var gyro = Input.get_gyroscope()
+
+	# Check if we have all needed data
+	if grav.length() < 0.1:
+		if acc.length() < 0.1:
+			# we don't have either...
+			grav = Vector3(0.0, -1.0, 0.0)
+		else:
+			# The gravity vector is calculated by the OS by combining the other sensor inputs.
+			# If we don't have a gravity vector, from now on, use accelerometer...
+			grav = acc
+
+	# Using our gyro and doing a drift correction with our gravity vector gives the best result
+	var new_basis = apply_rotation_based_on_phone_tilt(gyro, transform.basis, delta).orthonormalized()
+	transform.basis = drift_correction(new_basis, grav)
+	
 # This function rotates the basis by gyro input with scaling based on delta time
 func rotate_by_gyro(p_gyro, p_basis, p_delta):
 	var rotate = Basis()
@@ -39,23 +77,3 @@ func apply_rotation_based_on_phone_tilt(gyro, p_basis, delta):
 	else:
 		# If the tilt is below the threshold, do not apply any rotation
 		return p_basis
-
-func _process(delta):
-	# Get our data
-	var acc = Input.get_accelerometer()
-	var grav = Input.get_gravity()
-	var gyro = Input.get_gyroscope()
-
-	# Check if we have all needed data
-	if grav.length() < 0.1:
-		if acc.length() < 0.1:
-			# we don't have either...
-			grav = Vector3(0.0, -1.0, 0.0)
-		else:
-			# The gravity vector is calculated by the OS by combining the other sensor inputs.
-			# If we don't have a gravity vector, from now on, use accelerometer...
-			grav = acc
-
-	# Using our gyro and doing a drift correction with our gravity vector gives the best result
-	var new_basis = apply_rotation_based_on_phone_tilt(gyro, transform.basis, delta).orthonormalized()
-	transform.basis = drift_correction(new_basis, grav)
