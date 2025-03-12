@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://bwhksm725kppf"]
 
-[ext_resource type="Script" path="res://Scripts/Manager/HudManager.gd" id="1_47kyg"]
+[ext_resource type="Script" uid="uid://bcexgbrp67fs1" path="res://Scripts/Manager/HudManager.gd" id="1_47kyg"]
 
 [node name="Hud" type="CanvasLayer"]
 visible = false

@@ -1,8 +1,8 @@
 [gd_scene load_steps=9 format=3 uid="uid://5lbvsi7rf7ae"]
 
-[ext_resource type="Script" path="res://Scripts/Menu/intro.gd" id="1_rh3ju"]
+[ext_resource type="Script" uid="uid://dxvp2vr6civbr" path="res://Scripts/Menu/intro.gd" id="1_rh3ju"]
 [ext_resource type="FontFile" uid="uid://b51e4e1htly8h" path="res://Assets/Fonts/PressStart2P-Regular.ttf" id="3_6rt42"]
-[ext_resource type="VideoStream" path="res://Assets/Videos/NP_Startup_cut.ogv" id="3_srhp0"]
+[ext_resource type="VideoStream" uid="uid://ckfljmamvm2qh" path="res://Assets/Videos/NP_Startup_cut.ogv" id="3_srhp0"]
 [ext_resource type="Texture2D" uid="uid://bxcat2cpo7u1o" path="res://Assets/Videos/original-outline-vertical-light.svg" id="3_y12qa"]
 
 [sub_resource type="Environment" id="Environment_4rkfh"]

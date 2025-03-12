@@ -15,7 +15,7 @@ func _ready() -> void:
 
 
 func _process(_delta):
-	if Input.is_action_just_pressed("skip_intro"):
+	if Input.is_action_just_pressed("Click"):
 		show_main_menu()
 
 func _on_video_stream_player_finished():

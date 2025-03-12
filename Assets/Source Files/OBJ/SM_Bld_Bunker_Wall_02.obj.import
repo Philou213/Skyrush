@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dqc8wta81217r"
+path="res://.godot/imported/SM_Bld_Bunker_Wall_02.obj-cbc832b0e8b7b2278246ac3533979bf6.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Bld_Bunker_Wall_02.obj-cbc832b0e8b7b2278246ac3533979bf6.mesh"]
+
+source_file="res://Assets/Source Files/OBJ/SM_Bld_Bunker_Wall_02.obj"
+dest_files=["res://.godot/imported/SM_Bld_Bunker_Wall_02.obj-cbc832b0e8b7b2278246ac3533979bf6.mesh", "res://.godot/imported/SM_Bld_Bunker_Wall_02.obj-cbc832b0e8b7b2278246ac3533979bf6.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

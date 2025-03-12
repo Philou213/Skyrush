@@ -1,43 +1,26 @@
-[gd_scene load_steps=7 format=3 uid="uid://5aby6u28a7xv"]
+[gd_scene load_steps=5 format=3 uid="uid://5aby6u28a7xv"]
 
-[ext_resource type="PackedScene" uid="uid://dh4cjxs7i6o8c" path="res://Scenes/Menus/PauseMenu.tscn" id="1_ihkxr"]
-[ext_resource type="Texture2D" uid="uid://chvbdbjo8xytd" path="res://Assets/Sprites/MainMenu/By.svg" id="2_cdnpy"]
-[ext_resource type="Script" path="res://Scripts/StateMachine/State_Machine.gd" id="3_0ov5o"]
-[ext_resource type="Script" path="res://Scripts/Entities/ExampleStateMachine/WanderState.gd" id="4_nav0v"]
-[ext_resource type="Script" path="res://Scripts/Entities/ExampleStateMachine/IdleState.gd" id="5_quykv"]
+[ext_resource type="PackedScene" uid="uid://ikfkgv32chhi" path="res://Scenes/Objects/Plane.tscn" id="1_klhja"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_daf2k"]
-size = Vector2(176, 123)
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_klhja"]
 
-[node name="LevelTemplate" type="Node2D"]
+[sub_resource type="Sky" id="Sky_ujbk4"]
+sky_material = SubResource("ProceduralSkyMaterial_klhja")
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[sub_resource type="Environment" id="Environment_klhja"]
+background_mode = 2
+sky = SubResource("Sky_ujbk4")
+ambient_light_color = Color(0.509286, 0.509286, 0.509286, 1)
 
-[node name="PauseMenu" parent="Camera2D" instance=ExtResource("1_ihkxr")]
-visible = false
-offset_left = 0.0
-offset_top = 0.0
-offset_right = 0.0
-offset_bottom = 0.0
+[node name="Level" type="Node3D"]
 
-[node name="CharacterBody2D" type="CharacterBody2D" parent="."]
-motion_mode = 1
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_klhja")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D"]
-position = Vector2(-4, -4.5)
-shape = SubResource("RectangleShape2D_daf2k")
+[node name="Plane" parent="." instance=ExtResource("1_klhja")]
 
-[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D"]
-texture = ExtResource("2_cdnpy")
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -0.195347, 0.980734, 0, -0.980734, -0.195347, 0, 9.68104, 0)
 
-[node name="State machine" type="Node" parent="CharacterBody2D" node_paths=PackedStringArray("initial_state")]
-script = ExtResource("3_0ov5o")
-initial_state = NodePath("IdleState")
-
-[node name="WanderState" type="Node" parent="CharacterBody2D/State machine" node_paths=PackedStringArray("entity")]
-script = ExtResource("4_nav0v")
-entity = NodePath("../..")
-move_speed = 100
-
-[node name="IdleState" type="Node" parent="CharacterBody2D/State machine"]
-script = ExtResource("5_quykv")
+[node name="Camera3D2" type="Camera3D" parent="."]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 1.6469, -7.91396)

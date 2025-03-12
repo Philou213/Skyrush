@@ -1,8 +1,8 @@
 [gd_scene load_steps=4 format=3 uid="uid://dwg5gvl6rrjeg"]
 
-[ext_resource type="Script" path="res://Scripts/UI/floating_ui.gd" id="1_pmpv1"]
+[ext_resource type="Script" uid="uid://77yqma3trt6b" path="res://Scripts/UI/floating_ui.gd" id="1_pmpv1"]
 [ext_resource type="Texture2D" uid="uid://cexyw4bucmdps" path="res://Assets/Icons/back.svg" id="2_clchx"]
-[ext_resource type="Script" path="res://Scripts/Buttons/back_script.gd" id="3_uvvv1"]
+[ext_resource type="Script" uid="uid://p55dy6jkmwgx" path="res://Scripts/Buttons/back_script.gd" id="3_uvvv1"]
 
 [node name="BackButton" type="Control"]
 layout_mode = 3

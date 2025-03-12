@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dwe8pcwfmte4u"
+path="res://.godot/imported/SM_Env_Flag_Pole_France.obj-d93e5d0a4f2c312f1b6d90e67cda3c7c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Env_Flag_Pole_France.obj-d93e5d0a4f2c312f1b6d90e67cda3c7c.mesh"]
+
+source_file="res://Assets/Source Files/OBJ/SM_Env_Flag_Pole_France.obj"
+dest_files=["res://.godot/imported/SM_Env_Flag_Pole_France.obj-d93e5d0a4f2c312f1b6d90e67cda3c7c.mesh", "res://.godot/imported/SM_Env_Flag_Pole_France.obj-d93e5d0a4f2c312f1b6d90e67cda3c7c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

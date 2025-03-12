@@ -1,10 +1,10 @@
 [gd_scene load_steps=9 format=3 uid="uid://b5ui348xrja2j"]
 
-[ext_resource type="Script" path="res://Scripts/Menu/credits.gd" id="1_jgnww"]
-[ext_resource type="Script" path="res://Scripts/Buttons/GamepadUI.gd" id="2_m0gci"]
+[ext_resource type="Script" uid="uid://dml0dv7at41er" path="res://Scripts/Menu/credits.gd" id="1_jgnww"]
+[ext_resource type="Script" uid="uid://ca1xd8r4raciy" path="res://Scripts/Buttons/GamepadUI.gd" id="2_m0gci"]
 [ext_resource type="FontFile" uid="uid://b51e4e1htly8h" path="res://Assets/Fonts/PressStart2P-Regular.ttf" id="2_yqpi3"]
 [ext_resource type="LabelSettings" uid="uid://cw355ejs16c6d" path="res://Assets/Fonts/label_settings.tres" id="3_6aw2s"]
-[ext_resource type="Script" path="res://Scripts/UI/floating_ui.gd" id="3_xtxaf"]
+[ext_resource type="Script" uid="uid://77yqma3trt6b" path="res://Scripts/UI/floating_ui.gd" id="3_xtxaf"]
 [ext_resource type="PackedScene" uid="uid://dwg5gvl6rrjeg" path="res://Scenes/Menus/Buttons/BackButton.tscn" id="5_degih"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_41kea"]

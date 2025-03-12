@@ -1,7 +1,7 @@
 extends Node2D
 class_name SceneManager
 
-const GAME = preload("res://Scenes/Levels/Level_template.tscn")
+const GAME = preload("res://Scenes/test.tscn")
 const CREDITS = preload("res://Scenes/Menus/Credits.tscn")
 const MAIN_MENU = preload("res://Scenes/Menus/MainMenu.tscn")
 const SETTINGS = preload("res://Scenes/Menus/SettingsMenu.tscn")
@@ -12,7 +12,7 @@ var previous_scene
 @onready var transition_rect_animation = $TransitionRect/AnimationPlayer
 @export var transition_speed = 2
 
-func load_game() -> Node2D:
+func load_game() -> Node:
 	return await load_scene(GAME)
 	
 func load_main_menu() -> Node2D:

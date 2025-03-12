@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://be2xsq2j20xi7"
+path="res://.godot/imported/SM_Env_Beach_Crater_01.obj-302d540d102511fd41e69d252e2a09cb.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Env_Beach_Crater_01.obj-302d540d102511fd41e69d252e2a09cb.mesh"]
+
+source_file="res://Assets/Source Files/OBJ/SM_Env_Beach_Crater_01.obj"
+dest_files=["res://.godot/imported/SM_Env_Beach_Crater_01.obj-302d540d102511fd41e69d252e2a09cb.mesh", "res://.godot/imported/SM_Env_Beach_Crater_01.obj-302d540d102511fd41e69d252e2a09cb.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

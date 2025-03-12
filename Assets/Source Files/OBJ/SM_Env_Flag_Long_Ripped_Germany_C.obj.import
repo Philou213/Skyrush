@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bmx5gwoqjw11n"
+path="res://.godot/imported/SM_Env_Flag_Long_Ripped_Germany_C.obj-09bc73b3f80d0abbd103a84cb0babcfe.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Env_Flag_Long_Ripped_Germany_C.obj-09bc73b3f80d0abbd103a84cb0babcfe.mesh"]
+
+source_file="res://Assets/Source Files/OBJ/SM_Env_Flag_Long_Ripped_Germany_C.obj"
+dest_files=["res://.godot/imported/SM_Env_Flag_Long_Ripped_Germany_C.obj-09bc73b3f80d0abbd103a84cb0babcfe.mesh", "res://.godot/imported/SM_Env_Flag_Long_Ripped_Germany_C.obj-09bc73b3f80d0abbd103a84cb0babcfe.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

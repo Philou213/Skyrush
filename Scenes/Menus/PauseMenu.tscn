@@ -1,7 +1,7 @@
 [gd_scene load_steps=9 format=3 uid="uid://dh4cjxs7i6o8c"]
 
-[ext_resource type="Script" path="res://Scripts/Buttons/pause_menu.gd" id="1_87pjb"]
-[ext_resource type="Script" path="res://Scripts/Buttons/GamepadUI.gd" id="2_gauam"]
+[ext_resource type="Script" uid="uid://cqqqigitcjx1g" path="res://Scripts/Buttons/pause_menu.gd" id="1_87pjb"]
+[ext_resource type="Script" uid="uid://ca1xd8r4raciy" path="res://Scripts/Buttons/GamepadUI.gd" id="2_gauam"]
 [ext_resource type="FontFile" uid="uid://b51e4e1htly8h" path="res://Assets/Fonts/PressStart2P-Regular.ttf" id="3_g35kj"]
 [ext_resource type="PackedScene" uid="uid://b5dqpgdoeb6x" path="res://Scenes/Menus/Buttons/Button.tscn" id="4_uh031"]
 

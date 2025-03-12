@@ -1,7 +1,7 @@
 [gd_scene load_steps=5 format=3 uid="uid://b5dqpgdoeb6x"]
 
 [ext_resource type="FontFile" uid="uid://b51e4e1htly8h" path="res://Assets/Fonts/PressStart2P-Regular.ttf" id="1_sgonx"]
-[ext_resource type="Script" path="res://Scripts/Buttons/Button_script.gd" id="2_c2apb"]
+[ext_resource type="Script" uid="uid://c352btpwijys3" path="res://Scripts/Buttons/Button_script.gd" id="2_c2apb"]
 [ext_resource type="LabelSettings" uid="uid://cw355ejs16c6d" path="res://Assets/Fonts/label_settings.tres" id="3_ese4l"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_nfsqc"]

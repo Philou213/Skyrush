@@ -2,7 +2,6 @@ extends Control
 class_name PauseMenu
 
 @onready var blur: ColorRect = $Blur
-@onready var super_container: GamepadUI = $SuperContainer
 
 var is_opened := false
 	

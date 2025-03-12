@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://g35syxtbhpqc"
+path="res://.godot/imported/SM_Env_Trench_Planks_03.obj-896b4fe7cc3e7010a321b2683f898eff.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Env_Trench_Planks_03.obj-896b4fe7cc3e7010a321b2683f898eff.mesh"]
+
+source_file="res://Assets/Source Files/OBJ/SM_Env_Trench_Planks_03.obj"
+dest_files=["res://.godot/imported/SM_Env_Trench_Planks_03.obj-896b4fe7cc3e7010a321b2683f898eff.mesh", "res://.godot/imported/SM_Env_Trench_Planks_03.obj-896b4fe7cc3e7010a321b2683f898eff.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

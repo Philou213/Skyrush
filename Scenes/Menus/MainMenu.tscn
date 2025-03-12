@@ -1,15 +1,16 @@
 [gd_scene load_steps=11 format=3 uid="uid://iiopsl2jnac1"]
 
-[ext_resource type="Script" path="res://Scripts/Menu/main_menu.gd" id="1_2asjq"]
-[ext_resource type="Script" path="res://Scripts/Buttons/GamepadUI.gd" id="2_q8shq"]
-[ext_resource type="Script" path="res://Scripts/UI/floating_ui.gd" id="2_y3dni"]
+[ext_resource type="Script" uid="uid://cjuc2dfka70wo" path="res://Scripts/Menu/main_menu.gd" id="1_2asjq"]
+[ext_resource type="Script" uid="uid://77yqma3trt6b" path="res://Scripts/UI/floating_ui.gd" id="2_y3dni"]
 [ext_resource type="PackedScene" uid="uid://b5dqpgdoeb6x" path="res://Scenes/Menus/Buttons/Button.tscn" id="4_mxlt2"]
-[ext_resource type="Script" path="res://Scripts/Buttons/play_btn.gd" id="4_q0me5"]
-[ext_resource type="Script" path="res://Scripts/Buttons/credits_btn.gd" id="5_tryhm"]
-[ext_resource type="Script" path="res://Scripts/Buttons/settings_btn.gd" id="6_7art6"]
-[ext_resource type="Script" path="res://Scripts/Buttons/exit_btn.gd" id="6_xfefy"]
+[ext_resource type="Script" uid="uid://b1iijtomtntfe" path="res://Scripts/Buttons/play_btn.gd" id="4_q0me5"]
+[ext_resource type="Script" uid="uid://r60cxoeotyb7" path="res://Scripts/Buttons/credits_btn.gd" id="5_tryhm"]
+[ext_resource type="Script" uid="uid://c7x2whoft14is" path="res://Scripts/Buttons/settings_btn.gd" id="6_7art6"]
+[ext_resource type="Script" uid="uid://dogj8vvct4ir8" path="res://Scripts/Buttons/exit_btn.gd" id="6_xfefy"]
 [ext_resource type="Texture2D" uid="uid://bnjlvngyx4wqx" path="res://Assets/Sprites/MainMenu/Piece.svg" id="7_8dkh6"]
 [ext_resource type="Texture2D" uid="uid://chvbdbjo8xytd" path="res://Assets/Sprites/MainMenu/By.svg" id="8_gt78w"]
+
+[sub_resource type="GDScript" id="GDScript_7as8u"]
 
 [node name="MainMenu" type="Node2D"]
 z_index = 15
@@ -17,7 +18,7 @@ script = ExtResource("1_2asjq")
 
 [node name="Camera2D" type="Camera2D" parent="."]
 
-[node name="MainMenu" type="Control" parent="." node_paths=PackedStringArray("FirstControl")]
+[node name="MainMenu" type="Control" parent="."]
 layout_mode = 3
 anchors_preset = 8
 anchor_left = 0.5
@@ -29,8 +30,7 @@ offset_bottom = 124.0
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(1.75428, 1.75428)
-script = ExtResource("2_q8shq")
-FirstControl = NodePath("VBoxContainer/CenterContainer/Play")
+script = SubResource("GDScript_7as8u")
 metadata/_edit_horizontal_guides_ = [695.0]
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MainMenu"]

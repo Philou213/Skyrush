@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://da7383yim1fdb"
+path="res://.godot/imported/SM_Env_Tree_Shard_03.obj-c3c0962bb7ab339ee657c5e542c37194.mesh"
+
+[deps]
+
+files=["res://.godot/imported/SM_Env_Tree_Shard_03.obj-c3c0962bb7ab339ee657c5e542c37194.mesh"]
+
+source_file="res://Assets/Source Files/OBJ/SM_Env_Tree_Shard_03.obj"
+dest_files=["res://.godot/imported/SM_Env_Tree_Shard_03.obj-c3c0962bb7ab339ee657c5e542c37194.mesh", "res://.godot/imported/SM_Env_Tree_Shard_03.obj-c3c0962bb7ab339ee657c5e542c37194.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
