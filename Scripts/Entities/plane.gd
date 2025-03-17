@@ -2,6 +2,8 @@ extends CharacterBody3D
 class_name PlaneObject
 
 @export var normal_speed : float = 100
+@export var rotation_speed : float = 1.0
+@export var threshold : float = 0.1
 
 func _ready() -> void:
 	pass
@@ -22,29 +24,21 @@ func move_forward(delta):
 
 func rotate_plane(delta):
 	var acc = Input.get_accelerometer()
-	var grav = Input.get_gravity()
-	var gyro = Input.get_gyroscope()
 
-	# Check if we have all needed data
-	if grav.length() < 0.1:
-		if acc.length() < 0.1:
-			# we don't have either...
-			grav = Vector3(0.0, -1.0, 0.0)
-		else:
-			# The gravity vector is calculated by the OS by combining the other sensor inputs.
-			# If we don't have a gravity vector, from now on, use accelerometer...
-			grav = acc
-
-	# Using our gyro and doing a drift correction with our gravity vector gives the best result
-	var new_basis = apply_rotation_based_on_phone_tilt(gyro, transform.basis, delta).orthonormalized()
-	transform.basis = drift_correction(new_basis, grav)
+	var roll = acc.x
+	var pitch = acc.z
+	if abs(roll) > threshold:
+		rotation.z -= roll * rotation_speed * delta * -1
+		
+	if abs(pitch) > threshold:
+		rotation.x -= pitch * rotation_speed * delta
 	
 # This function rotates the basis by gyro input with scaling based on delta time
 func rotate_by_gyro(p_gyro, p_basis, p_delta):
 	var rotate = Basis()
 
 	rotate = rotate.rotated(p_basis.x, -p_gyro.x * p_delta)
-	rotate = rotate.rotated(p_basis.y, -p_gyro.y * p_delta)
+	#rotate = rotate.rotated(p_basis.y, -p_gyro.y * p_delta)
 	rotate = rotate.rotated(p_basis.z, -p_gyro.z * p_delta)
 
 	return rotate * p_basis
