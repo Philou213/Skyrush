@@ -19,7 +19,7 @@ ambient_light_color = Color(0.509286, 0.509286, 0.509286, 1)
 environment = SubResource("Environment_klhja")
 
 [node name="Plane" parent="." instance=ExtResource("1_klhja")]
-normal_speed = 50.0
+acceleration_rate = 100.0
 rotation_speed = 0.8
 threshold = 0.5
 
