@@ -1,12 +1,21 @@
-[gd_scene load_steps=3 format=3 uid="uid://pq7hqldkhov"]
+[gd_scene load_steps=6 format=3 uid="uid://pq7hqldkhov"]
+
+[ext_resource type="Script" uid="uid://4jpy7opdvcq2" path="res://Scripts/Entities/Checkpoint.gd" id="1_8cckn"]
+[ext_resource type="AudioStream" uid="uid://cu30rji72ae2s" path="res://Assets/Sounds/jump.ogg" id="2_awlgn"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_mqxwy"]
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_awlgn"]
+vertex_color_use_as_albedo = true
+albedo_color = Color(1, 0, 0, 1)
+
 [sub_resource type="TorusMesh" id="TorusMesh_8cckn"]
-inner_radius = 0.156
+material = SubResource("StandardMaterial3D_awlgn")
+inner_radius = 0.9
 
 [node name="Checkpoint" type="Area3D"]
 transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 0, 0, 0)
+script = ExtResource("1_8cckn")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
 transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 0.5, 0, 0, 0)
@@ -17,3 +26,4 @@ transform = Transform3D(1, 0, 0, 0, -0.00113444, 0.999999, 0, -0.999999, -0.0011
 mesh = SubResource("TorusMesh_8cckn")
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("2_awlgn")

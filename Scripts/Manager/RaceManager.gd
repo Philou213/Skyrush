@@ -1,6 +1,6 @@
 extends Node
 
-@export var total_checkpoints: int = 0
+@export var total_checkpoints: int = 3
 var next_checkpoint_index: int = 0
 
 func _ready():
@@ -11,7 +11,7 @@ func _ready():
 
 func _on_checkpoint_passed(index: int):
 	if index == next_checkpoint_index:
-		print("Checkpoint", index, "passed!")
+		print("Checkpoint ", index, " passed!")
 		next_checkpoint_index += 1
 
 		if next_checkpoint_index == total_checkpoints:
