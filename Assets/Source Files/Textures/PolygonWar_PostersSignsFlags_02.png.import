@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cdme0g2fhovgr"
-path.s3tc="res://.godot/imported/PolygonWar_PostersSignsFlags_02.png-b11d5615b3715fb6ca94cff6d0ac8290.s3tc.ctex"
-path.etc2="res://.godot/imported/PolygonWar_PostersSignsFlags_02.png-b11d5615b3715fb6ca94cff6d0ac8290.etc2.ctex"
+path.s3tc="res://.godot/imported/PolygonWar_PostersSignsFlags_02.png-18d93ec38e531b7475533c5fa86323b4.s3tc.ctex"
+path.etc2="res://.godot/imported/PolygonWar_PostersSignsFlags_02.png-18d93ec38e531b7475533c5fa86323b4.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/Source Files/textures/PolygonWar_PostersSignsFlags_02.png"
-dest_files=["res://.godot/imported/PolygonWar_PostersSignsFlags_02.png-b11d5615b3715fb6ca94cff6d0ac8290.s3tc.ctex", "res://.godot/imported/PolygonWar_PostersSignsFlags_02.png-b11d5615b3715fb6ca94cff6d0ac8290.etc2.ctex"]
+source_file="res://Assets/Source Files/Textures/PolygonWar_PostersSignsFlags_02.png"
+dest_files=["res://.godot/imported/PolygonWar_PostersSignsFlags_02.png-18d93ec38e531b7475533c5fa86323b4.s3tc.ctex", "res://.godot/imported/PolygonWar_PostersSignsFlags_02.png-18d93ec38e531b7475533c5fa86323b4.etc2.ctex"]
 
 [params]
 

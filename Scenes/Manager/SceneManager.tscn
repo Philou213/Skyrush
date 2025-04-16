@@ -79,5 +79,5 @@ metadata/_edit_use_anchors_ = true
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="TransitionRect"]
 libraries = {
-"": SubResource("AnimationLibrary_pxab6")
+&"": SubResource("AnimationLibrary_pxab6")
 }

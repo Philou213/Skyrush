@@ -1,7 +1,8 @@
-[gd_scene load_steps=6 format=3 uid="uid://5aby6u28a7xv"]
+[gd_scene load_steps=8 format=3 uid="uid://5aby6u28a7xv"]
 
 [ext_resource type="PackedScene" uid="uid://ikfkgv32chhi" path="res://Scenes/Objects/Plane.tscn" id="1_klhja"]
 [ext_resource type="PackedScene" uid="uid://bg1n4klcev2te" path="res://Assets/Source Files/FBX/SM_Env_Mountains_Grass_01.fbx" id="2_ujbk4"]
+[ext_resource type="PackedScene" uid="uid://pq7hqldkhov" path="res://Scenes/Objects/Checkpoint.tscn" id="3_skh4f"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_klhja"]
 
@@ -12,6 +13,8 @@ sky_material = SubResource("ProceduralSkyMaterial_klhja")
 background_mode = 2
 sky = SubResource("Sky_ujbk4")
 ambient_light_color = Color(0.509286, 0.509286, 0.509286, 1)
+
+[sub_resource type="TorusMesh" id="TorusMesh_skh4f"]
 
 [node name="Level" type="Node3D"]
 
@@ -28,6 +31,16 @@ transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 1.6
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, -0.195347, 0.980734, 0, -0.980734, -0.195347, 0, 9.68104, 0)
+
+[node name="Checkpoint" parent="." instance=ExtResource("3_skh4f")]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, -4.59013, 9.89605, 225.953)
+
+[node name="Area3D" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.233, 3.41767, 28.1491)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Area3D"]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 10.1015, 2.32985, 35.9729)
+mesh = SubResource("TorusMesh_skh4f")
 
 [node name="SM_Env_Mountains_Grass_01" parent="." instance=ExtResource("2_ujbk4")]
 transform = Transform3D(10000, 0, 0, 0, 10000, 0, 0, 0, 10000, 0, -617.765, 0)

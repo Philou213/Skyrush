@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://hg33xovxacdr"]
+
+[ext_resource type="Script" uid="uid://b5l3x7t1sx37u" path="res://Scripts/Manager/RaceManager.gd" id="1_pwt6d"]
+
+[node name="RaceManager" type="Node"]
+script = ExtResource("1_pwt6d")

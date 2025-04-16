@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ct0rm37pwq85"
-path.s3tc="res://.godot/imported/American_Vehicle_Texture_01_Destroyed.png-73730a4bf4ec09f8d4a846ea8a61373e.s3tc.ctex"
-path.etc2="res://.godot/imported/American_Vehicle_Texture_01_Destroyed.png-73730a4bf4ec09f8d4a846ea8a61373e.etc2.ctex"
+path.s3tc="res://.godot/imported/American_Vehicle_Texture_01_Destroyed.png-953b5a6c0386e78d066489c757d63d99.s3tc.ctex"
+path.etc2="res://.godot/imported/American_Vehicle_Texture_01_Destroyed.png-953b5a6c0386e78d066489c757d63d99.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/Source Files/textures/American_Vehicle_Texture_01_Destroyed.png"
-dest_files=["res://.godot/imported/American_Vehicle_Texture_01_Destroyed.png-73730a4bf4ec09f8d4a846ea8a61373e.s3tc.ctex", "res://.godot/imported/American_Vehicle_Texture_01_Destroyed.png-73730a4bf4ec09f8d4a846ea8a61373e.etc2.ctex"]
+source_file="res://Assets/Source Files/Textures/American_Vehicle_Texture_01_Destroyed.png"
+dest_files=["res://.godot/imported/American_Vehicle_Texture_01_Destroyed.png-953b5a6c0386e78d066489c757d63d99.s3tc.ctex", "res://.godot/imported/American_Vehicle_Texture_01_Destroyed.png-953b5a6c0386e78d066489c757d63d99.etc2.ctex"]
 
 [params]
 

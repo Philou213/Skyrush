@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://wh5qsqwrahil"
-path.s3tc="res://.godot/imported/Cobblestone_01.png-2afe040bc59f6aee914823366e010df9.s3tc.ctex"
-path.etc2="res://.godot/imported/Cobblestone_01.png-2afe040bc59f6aee914823366e010df9.etc2.ctex"
+path.s3tc="res://.godot/imported/Cobblestone_01.png-4acc8e724d32e745842c2aaf55472dad.s3tc.ctex"
+path.etc2="res://.godot/imported/Cobblestone_01.png-4acc8e724d32e745842c2aaf55472dad.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/Source Files/textures/Cobblestone_01.png"
-dest_files=["res://.godot/imported/Cobblestone_01.png-2afe040bc59f6aee914823366e010df9.s3tc.ctex", "res://.godot/imported/Cobblestone_01.png-2afe040bc59f6aee914823366e010df9.etc2.ctex"]
+source_file="res://Assets/Source Files/Textures/Cobblestone_01.png"
+dest_files=["res://.godot/imported/Cobblestone_01.png-4acc8e724d32e745842c2aaf55472dad.s3tc.ctex", "res://.godot/imported/Cobblestone_01.png-4acc8e724d32e745842c2aaf55472dad.etc2.ctex"]
 
 [params]
 

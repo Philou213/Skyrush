@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dokn8re2b2mmr"
-path.s3tc="res://.godot/imported/Netting_Texture.tga-5132c4b1f7b3c0c81f8bb96641e257e8.s3tc.ctex"
-path.etc2="res://.godot/imported/Netting_Texture.tga-5132c4b1f7b3c0c81f8bb96641e257e8.etc2.ctex"
+path.s3tc="res://.godot/imported/Netting_Texture.tga-851c7542ed48e8a261d8c97619ecb069.s3tc.ctex"
+path.etc2="res://.godot/imported/Netting_Texture.tga-851c7542ed48e8a261d8c97619ecb069.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/Source Files/textures/Netting_Texture.tga"
-dest_files=["res://.godot/imported/Netting_Texture.tga-5132c4b1f7b3c0c81f8bb96641e257e8.s3tc.ctex", "res://.godot/imported/Netting_Texture.tga-5132c4b1f7b3c0c81f8bb96641e257e8.etc2.ctex"]
+source_file="res://Assets/Source Files/Textures/Netting_Texture.tga"
+dest_files=["res://.godot/imported/Netting_Texture.tga-851c7542ed48e8a261d8c97619ecb069.s3tc.ctex", "res://.godot/imported/Netting_Texture.tga-851c7542ed48e8a261d8c97619ecb069.etc2.ctex"]
 
 [params]
 

@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://8hp21u2rxrss"
-path.s3tc="res://.godot/imported/German_Fighter_Texture.png-c47ba45db2673e18da48c3450fc3ff39.s3tc.ctex"
-path.etc2="res://.godot/imported/German_Fighter_Texture.png-c47ba45db2673e18da48c3450fc3ff39.etc2.ctex"
+path.s3tc="res://.godot/imported/German_Fighter_Texture.png-c8f2468f99bcb032ee0754e0fc89efe4.s3tc.ctex"
+path.etc2="res://.godot/imported/German_Fighter_Texture.png-c8f2468f99bcb032ee0754e0fc89efe4.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/Source Files/textures/German_Fighter_Texture.png"
-dest_files=["res://.godot/imported/German_Fighter_Texture.png-c47ba45db2673e18da48c3450fc3ff39.s3tc.ctex", "res://.godot/imported/German_Fighter_Texture.png-c47ba45db2673e18da48c3450fc3ff39.etc2.ctex"]
+source_file="res://Assets/Source Files/Textures/German_Fighter_Texture.png"
+dest_files=["res://.godot/imported/German_Fighter_Texture.png-c8f2468f99bcb032ee0754e0fc89efe4.s3tc.ctex", "res://.godot/imported/German_Fighter_Texture.png-c8f2468f99bcb032ee0754e0fc89efe4.etc2.ctex"]
 
 [params]
 

@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://m3btjny7ld2b"
-path.s3tc="res://.godot/imported/Russian_Vehicle_Texture_01_Destroyed.png-db21cdb00ce76f1343b8d369506f0a33.s3tc.ctex"
-path.etc2="res://.godot/imported/Russian_Vehicle_Texture_01_Destroyed.png-db21cdb00ce76f1343b8d369506f0a33.etc2.ctex"
+path.s3tc="res://.godot/imported/Russian_Vehicle_Texture_01_Destroyed.png-c60f980da4287400122939f612562fac.s3tc.ctex"
+path.etc2="res://.godot/imported/Russian_Vehicle_Texture_01_Destroyed.png-c60f980da4287400122939f612562fac.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/Source Files/textures/Russian_Vehicle_Texture_01_Destroyed.png"
-dest_files=["res://.godot/imported/Russian_Vehicle_Texture_01_Destroyed.png-db21cdb00ce76f1343b8d369506f0a33.s3tc.ctex", "res://.godot/imported/Russian_Vehicle_Texture_01_Destroyed.png-db21cdb00ce76f1343b8d369506f0a33.etc2.ctex"]
+source_file="res://Assets/Source Files/Textures/Russian_Vehicle_Texture_01_Destroyed.png"
+dest_files=["res://.godot/imported/Russian_Vehicle_Texture_01_Destroyed.png-c60f980da4287400122939f612562fac.s3tc.ctex", "res://.godot/imported/Russian_Vehicle_Texture_01_Destroyed.png-c60f980da4287400122939f612562fac.etc2.ctex"]
 
 [params]
 

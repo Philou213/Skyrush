@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bqfhvq8k54kgt"
-path.s3tc="res://.godot/imported/German_Vehicle_Texture_01.png-57943b0aa1753de979387f48394424b6.s3tc.ctex"
-path.etc2="res://.godot/imported/German_Vehicle_Texture_01.png-57943b0aa1753de979387f48394424b6.etc2.ctex"
+path.s3tc="res://.godot/imported/German_Vehicle_Texture_01.png-6e0d2806c9a99917965bf52752aeb5cd.s3tc.ctex"
+path.etc2="res://.godot/imported/German_Vehicle_Texture_01.png-6e0d2806c9a99917965bf52752aeb5cd.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/Source Files/textures/German_Vehicle_Texture_01.png"
-dest_files=["res://.godot/imported/German_Vehicle_Texture_01.png-57943b0aa1753de979387f48394424b6.s3tc.ctex", "res://.godot/imported/German_Vehicle_Texture_01.png-57943b0aa1753de979387f48394424b6.etc2.ctex"]
+source_file="res://Assets/Source Files/Textures/German_Vehicle_Texture_01.png"
+dest_files=["res://.godot/imported/German_Vehicle_Texture_01.png-6e0d2806c9a99917965bf52752aeb5cd.s3tc.ctex", "res://.godot/imported/German_Vehicle_Texture_01.png-6e0d2806c9a99917965bf52752aeb5cd.etc2.ctex"]
 
 [params]
 

@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ilermeg1r66f"
-path.s3tc="res://.godot/imported/PolygonWar_Texture_01_A.png-b93714066f86bf697c391c65b19bb717.s3tc.ctex"
-path.etc2="res://.godot/imported/PolygonWar_Texture_01_A.png-b93714066f86bf697c391c65b19bb717.etc2.ctex"
+path.s3tc="res://.godot/imported/PolygonWar_Texture_01_A.png-72f25416ead2e1ba9f70060c4b6db0c8.s3tc.ctex"
+path.etc2="res://.godot/imported/PolygonWar_Texture_01_A.png-72f25416ead2e1ba9f70060c4b6db0c8.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/Source Files/textures/PolygonWar_Texture_01_A.png"
-dest_files=["res://.godot/imported/PolygonWar_Texture_01_A.png-b93714066f86bf697c391c65b19bb717.s3tc.ctex", "res://.godot/imported/PolygonWar_Texture_01_A.png-b93714066f86bf697c391c65b19bb717.etc2.ctex"]
+source_file="res://Assets/Source Files/Textures/PolygonWar_Texture_01_A.png"
+dest_files=["res://.godot/imported/PolygonWar_Texture_01_A.png-72f25416ead2e1ba9f70060c4b6db0c8.s3tc.ctex", "res://.godot/imported/PolygonWar_Texture_01_A.png-72f25416ead2e1ba9f70060c4b6db0c8.etc2.ctex"]
 
 [params]
 
