@@ -15,27 +15,23 @@ func _on_body_entered(body):
 	if body.name != "Plane":
 		return
 
-	emit_signal("checkpoint_passed", checkpoint_index)
-	_trigger_effects()
-	# Get the direction the player is coming from
-	#var to_player = (body.global_transform.origin - global_transform.origin).normalized()
-	#var facing = global_transform.basis * forward_direction
+	if _is_correct_direction(body):
+		emit_signal("checkpoint_passed", checkpoint_index)
+	else:
+		print("Entered checkpoint ", checkpoint_index, " from wrong direction!")
 
-	#var dot = facing.normalized().dot(to_player)
+func _is_correct_direction(body: Node3D) -> bool:
+	var to_player = (body.global_transform.origin - global_transform.origin).normalized()
+	var facing = global_transform.basis * forward_direction.normalized()
+	var dot = facing.dot(to_player)
+	return dot > 0.7 # Adjust threshold for precision
 
-	#if dot > 0.7: # Adjust threshold as needed (1.0 is perfectly from the front)
-		#emit_signal("checkpoint_passed", checkpoint_index)
-		
 func _trigger_effects():
-	# Change color (assuming StandardMaterial3D on mesh)
 	var mat := mesh.get_active_material(0)
 	if mat is StandardMaterial3D:
-		# Duplicate to avoid editing a shared material
 		mat = mat.duplicate()
 		mesh.set_surface_override_material(0, mat)
-		mat.albedo_color = Color(0.3, 1.0, 0.3) # Light green
+		mat.albedo_color = Color(0.3, 1.0, 0.3) # Green
 	else:
 		push_warning("Material not found or not StandardMaterial3D!")
-
-
 	sound.play()

@@ -22,7 +22,7 @@ ambient_light_color = Color(0.509286, 0.509286, 0.509286, 1)
 [node name="Checkpoints" type="Node" parent="RaceManager"]
 
 [node name="Checkpoint" parent="RaceManager/Checkpoints" instance=ExtResource("3_skh4f")]
-transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, -4.59013, 9.89605, 225.953)
+transform = Transform3D(99.9102, 0, 4.23638, 0, 100, 0, -4.23638, 0, 99.9102, -4.59013, 9.89605, 225.953)
 
 [node name="Checkpoint2" parent="RaceManager/Checkpoints" instance=ExtResource("3_skh4f")]
 transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, -4.59013, 9.89605, 1094.05)
@@ -48,3 +48,18 @@ transform = Transform3D(1, 0, 0, 0, -0.195347, 0.980734, 0, -0.980734, -0.195347
 
 [node name="SM_Env_Mountains_Grass_01" parent="." instance=ExtResource("2_ujbk4")]
 transform = Transform3D(10000, 0, 0, 0, 10000, 0, 0, 0, 10000, 0, -617.765, 0)
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="LabelCheckpoint" type="Label" parent="UI"]
+offset_left = 35.0
+offset_top = 10.0
+offset_right = 75.0
+offset_bottom = 33.0
+
+[node name="LabelTimer" type="Label" parent="UI"]
+offset_left = 220.0
+offset_top = 1.0
+offset_right = 260.0
+offset_bottom = 24.0
+horizontal_alignment = 1

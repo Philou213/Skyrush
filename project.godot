@@ -12,7 +12,7 @@ config_version=5
 
 config/name="Skyrush"
 config/version="0"
-run/main_scene="uid://5aby6u28a7xv"
+run/main_scene="uid://iiopsl2jnac1"
 config/use_custom_user_dir=true
 run/main_loop_type="SubSystemManager"
 config/features=PackedStringArray("4.4", "Forward Plus")
