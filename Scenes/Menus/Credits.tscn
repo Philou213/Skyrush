@@ -1,7 +1,6 @@
-[gd_scene load_steps=9 format=3 uid="uid://b5ui348xrja2j"]
+[gd_scene load_steps=8 format=3 uid="uid://b5ui348xrja2j"]
 
 [ext_resource type="Script" uid="uid://dml0dv7at41er" path="res://Scripts/Menu/credits.gd" id="1_jgnww"]
-[ext_resource type="Script" uid="uid://ca1xd8r4raciy" path="res://Scripts/Buttons/GamepadUI.gd" id="2_m0gci"]
 [ext_resource type="FontFile" uid="uid://b51e4e1htly8h" path="res://Assets/Fonts/PressStart2P-Regular.ttf" id="2_yqpi3"]
 [ext_resource type="LabelSettings" uid="uid://cw355ejs16c6d" path="res://Assets/Fonts/label_settings.tres" id="3_6aw2s"]
 [ext_resource type="Script" uid="uid://77yqma3trt6b" path="res://Scripts/UI/floating_ui.gd" id="3_xtxaf"]
@@ -30,7 +29,7 @@ script = ExtResource("1_jgnww")
 
 [node name="Camera2D" type="Camera2D" parent="."]
 
-[node name="Credits" type="Control" parent="." node_paths=PackedStringArray("FirstControl")]
+[node name="Credits" type="Control" parent="."]
 layout_mode = 3
 anchors_preset = 8
 anchor_left = 0.5
@@ -40,8 +39,6 @@ anchor_bottom = 0.5
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(1.895, 1.895)
-script = ExtResource("2_m0gci")
-FirstControl = NodePath("Back/Button")
 
 [node name="Title" type="Label" parent="Credits"]
 layout_mode = 2
@@ -90,32 +87,11 @@ theme_override_constants/separation = 15
 [node name="CenterContainer5" type="CenterContainer" parent="Credits/Sounds/Names"]
 layout_mode = 2
 
-[node name="LinkButton" type="Label" parent="Credits/Sounds/Names/CenterContainer5"]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("2_yqpi3")
-theme_override_font_sizes/font_size = 18
-text = "Interface sounds - Kenney"
-label_settings = ExtResource("3_6aw2s")
-
 [node name="CenterContainer6" type="CenterContainer" parent="Credits/Sounds/Names"]
 layout_mode = 2
 
-[node name="LinkButton" type="Label" parent="Credits/Sounds/Names/CenterContainer6"]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("2_yqpi3")
-theme_override_font_sizes/font_size = 18
-text = "Impact sounds - Kenney"
-label_settings = ExtResource("3_6aw2s")
-
 [node name="CenterContainer7" type="CenterContainer" parent="Credits/Sounds/Names"]
 layout_mode = 2
-
-[node name="LinkButton" type="Label" parent="Credits/Sounds/Names/CenterContainer7"]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("2_yqpi3")
-theme_override_font_sizes/font_size = 18
-text = "Rubbing Wooden sticks - NoisyRedFox"
-label_settings = ExtResource("3_6aw2s")
 
 [node name="CenterContainer8" type="CenterContainer" parent="Credits/Sounds/Names"]
 layout_mode = 2
@@ -188,13 +164,6 @@ theme_override_constants/separation = 15
 [node name="CenterContainer" type="CenterContainer" parent="Credits/Game/Names2"]
 layout_mode = 2
 
-[node name="LinkButton" type="Label" parent="Credits/Game/Names2/CenterContainer"]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("2_yqpi3")
-theme_override_font_sizes/font_size = 18
-text = "Adam Maps"
-label_settings = ExtResource("3_6aw2s")
-
 [node name="CenterContainer2" type="CenterContainer" parent="Credits/Game/Names2"]
 layout_mode = 2
 
@@ -217,13 +186,6 @@ label_settings = ExtResource("3_6aw2s")
 
 [node name="CenterContainer4" type="CenterContainer" parent="Credits/Game/Names2"]
 layout_mode = 2
-
-[node name="LinkButton" type="Label" parent="Credits/Game/Names2/CenterContainer4"]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("2_yqpi3")
-theme_override_font_sizes/font_size = 18
-text = "Chase Clayton"
-label_settings = ExtResource("3_6aw2s")
 
 [node name="Assets" type="VBoxContainer" parent="Credits"]
 custom_minimum_size = Vector2(256, 0)
@@ -252,13 +214,6 @@ theme_override_constants/separation = 15
 [node name="CenterContainer9" type="CenterContainer" parent="Credits/Assets/Names"]
 layout_mode = 2
 
-[node name="LinkButton" type="Label" parent="Credits/Assets/Names/CenterContainer9"]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("2_yqpi3")
-theme_override_font_sizes/font_size = 18
-text = "Main Artist - SpaceCadetAstrodite"
-label_settings = ExtResource("3_6aw2s")
-
 [node name="CenterContainer4" type="CenterContainer" parent="Credits/Assets/Names"]
 visible = false
 layout_mode = 2
@@ -272,13 +227,6 @@ label_settings = ExtResource("3_6aw2s")
 
 [node name="CenterContainer6" type="CenterContainer" parent="Credits/Assets/Names"]
 layout_mode = 2
-
-[node name="LinkButton" type="Label" parent="Credits/Assets/Names/CenterContainer6"]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("2_yqpi3")
-theme_override_font_sizes/font_size = 18
-text = "Sci-fi lab - Foozle"
-label_settings = ExtResource("3_6aw2s")
 
 [node name="CenterContainer7" type="CenterContainer" parent="Credits/Assets/Names"]
 visible = false
