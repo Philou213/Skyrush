@@ -1,15 +1,24 @@
-[gd_scene load_steps=4 format=3 uid="uid://ikfkgv32chhi"]
+[gd_scene load_steps=5 format=3 uid="uid://ikfkgv32chhi"]
 
 [ext_resource type="Script" uid="uid://c4vjqntb65fy1" path="res://Scripts/Entities/plane.gd" id="1_36utl"]
-[ext_resource type="PackedScene" uid="uid://b0236ns8in70u" path="res://Scenes/Objects/PlaneVisual.tscn" id="1_ih3bp"]
+[ext_resource type="PackedScene" uid="uid://c0cvg277cytyc" path="res://Scenes/Objects/StuntPlaneVisual.tscn" id="2_36utl"]
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_0qjct"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_36utl"]
+size = Vector3(15.9121, 1.10284, 1.77206)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_umh33"]
+size = Vector3(4.37781, 2.7627, 10.121)
 
 [node name="Plane" type="CharacterBody3D"]
 motion_mode = 1
 script = ExtResource("1_36utl")
 
-[node name="SM_Veh_Plane_American_01" parent="." instance=ExtResource("1_ih3bp")]
-
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
-shape = SubResource("CapsuleShape3D_0qjct")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0934613, -0.801396, 1.3661)
+shape = SubResource("BoxShape3D_36utl")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0686976, -0.678414, 0.147781)
+shape = SubResource("BoxShape3D_umh33")
+
+[node name="SM_Veh_Plane_Stunt_01" parent="." instance=ExtResource("2_36utl")]

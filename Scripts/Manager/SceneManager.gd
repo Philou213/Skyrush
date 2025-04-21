@@ -1,7 +1,7 @@
 extends Node2D
 class_name SceneManager
 
-const GAME = preload("res://Scenes/Levels/Level_template.tscn")
+const GAME = preload("res://Scenes/Levels/Map.scn")
 const CREDITS = preload("res://Scenes/Menus/Credits.tscn")
 const MAIN_MENU = preload("res://Scenes/Menus/MainMenu.tscn")
 const SETTINGS = preload("res://Scenes/Menus/SettingsMenu.tscn")
