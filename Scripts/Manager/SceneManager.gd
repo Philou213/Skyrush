@@ -91,9 +91,10 @@ func fade_out():
 	transition_rect_animation.play("fade_out",-1, transition_speed)
 
 func  _input(_event: InputEvent) -> void:
-	if Input.is_action_just_pressed("Fullscreen") :
-		if DisplayServer.window_get_mode() != DisplayServer.WINDOW_MODE_EXCLUSIVE_FULLSCREEN :
-			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_EXCLUSIVE_FULLSCREEN)
-		else :
-			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_MAXIMIZED)
+	pass
+	#if Input.is_action_just_pressed("Fullscreen") :
+	#	if DisplayServer.window_get_mode() != DisplayServer.WINDOW_MODE_EXCLUSIVE_FULLSCREEN :
+	#		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_EXCLUSIVE_FULLSCREEN)
+	#	else :
+	#		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_MAXIMIZED)
 			
