@@ -2,8 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://hg33xovxacdr" path="res://Scenes/Manager/RaceManager.tscn" id="1_dvv14"]
 [ext_resource type="PackedScene" uid="uid://ikfkgv32chhi" path="res://Scenes/Objects/Plane.tscn" id="1_klhja"]
-[ext_resource type="PackedScene" uid="uid://bg1n4klcev2te" path="res://Assets/Source Files/FBX/SM_Env_Mountains_Grass_01.fbx" id="2_ujbk4"]
 [ext_resource type="PackedScene" uid="uid://pq7hqldkhov" path="res://Scenes/Objects/Checkpoint.tscn" id="3_skh4f"]
+[ext_resource type="PackedScene" uid="uid://nbqd71itq8ub" path="res://Assets/Source Files/POLYGON_War_Demo_Scene.fbx" id="4_dvv14"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_klhja"]
 
@@ -52,9 +52,6 @@ transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 1.6
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, -0.195347, 0.980734, 0, -0.980734, -0.195347, 0, 9.68104, 0)
 
-[node name="SM_Env_Mountains_Grass_01" parent="." instance=ExtResource("2_ujbk4")]
-transform = Transform3D(10000, 0, 0, 0, 10000, 0, 0, 0, 10000, 0, -617.765, 0)
-
 [node name="UI" type="CanvasLayer" parent="."]
 
 [node name="LabelCheckpoint" type="Label" parent="UI"]
@@ -71,3 +68,6 @@ offset_right = 215.0
 offset_bottom = 188.0
 label_settings = SubResource("LabelSettings_o78jb")
 horizontal_alignment = 1
+
+[node name="POLYGON_War_Demo_Scene" parent="." instance=ExtResource("4_dvv14")]
+transform = Transform3D(15, 0, 0, 0, 15, 0, 0, 0, 15, 60.6023, -245.584, -46.1601)
