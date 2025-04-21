@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://5aby6u28a7xv"]
+[gd_scene load_steps=10 format=3 uid="uid://5aby6u28a7xv"]
 
 [ext_resource type="PackedScene" uid="uid://hg33xovxacdr" path="res://Scenes/Manager/RaceManager.tscn" id="1_dvv14"]
 [ext_resource type="PackedScene" uid="uid://ikfkgv32chhi" path="res://Scenes/Objects/Plane.tscn" id="1_klhja"]
@@ -14,6 +14,12 @@ sky_material = SubResource("ProceduralSkyMaterial_klhja")
 background_mode = 2
 sky = SubResource("Sky_ujbk4")
 ambient_light_color = Color(0.509286, 0.509286, 0.509286, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_dvv14"]
+font_size = 64
+
+[sub_resource type="LabelSettings" id="LabelSettings_o78jb"]
+font_size = 64
 
 [node name="Level" type="Node3D"]
 
@@ -56,10 +62,12 @@ offset_left = 35.0
 offset_top = 10.0
 offset_right = 75.0
 offset_bottom = 33.0
+label_settings = SubResource("LabelSettings_dvv14")
 
 [node name="LabelTimer" type="Label" parent="UI"]
-offset_left = 220.0
-offset_top = 1.0
-offset_right = 260.0
-offset_bottom = 24.0
+offset_left = 46.0
+offset_top = 100.0
+offset_right = 215.0
+offset_bottom = 188.0
+label_settings = SubResource("LabelSettings_o78jb")
 horizontal_alignment = 1

@@ -1,10 +1,33 @@
-[gd_scene format=3 uid="uid://d4c6wvvouisvo"]
+[gd_scene load_steps=4 format=3 uid="uid://d4c6wvvouisvo"]
+
+[ext_resource type="PackedScene" uid="uid://b5dqpgdoeb6x" path="res://Scenes/Menus/Buttons/Button.tscn" id="1_md0eo"]
+[ext_resource type="Script" uid="uid://d1kjtblntufhq" path="res://Scripts/Buttons/back_btn.gd" id="2_wxuvo"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_4dtux"]
+font_size = 84
 
 [node name="EndMenu" type="Node2D"]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="."]
 
 [node name="Label" type="Label" parent="CanvasLayer"]
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = 859.0
+offset_top = 320.0
+offset_right = 1005.0
+offset_bottom = 343.0
+size_flags_horizontal = 4
 text = "NIVEAU COMPLÉTÉ"
+label_settings = SubResource("LabelSettings_4dtux")
+
+[node name="Play" parent="CanvasLayer" instance=ExtResource("1_md0eo")]
+offset_left = -227.0
+offset_top = 4.0
+offset_right = 115.0
+offset_bottom = 49.0
+pivot_offset = Vector2(170.43, 21.6613)
+script = ExtResource("2_wxuvo")
+
+[node name="Label" parent="CanvasLayer/Play" index="0"]
+text = "Revenir au menu"
+
+[editable path="CanvasLayer/Play"]
