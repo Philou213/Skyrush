@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://btces1176rfxc"]
+
+[ext_resource type="Script" uid="uid://dud2cfers6d2f" path="res://Scripts/Menu/rotating_plane.gd" id="1_8nmrt"]
+[ext_resource type="PackedScene" uid="uid://c0cvg277cytyc" path="res://Scenes/Objects/StuntPlaneVisual.tscn" id="1_xbb6p"]
+
+[sub_resource type="Environment" id="Environment_8nmrt"]
+background_mode = 1
+background_color = Color(0.286424, 0.49802, 0.98962, 1)
+
+[node name="RotatingPlane" type="Node3D"]
+script = ExtResource("1_8nmrt")
+
+[node name="SM_Veh_Plane_Stunt_01" parent="." instance=ExtResource("1_xbb6p")]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_8nmrt")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.491634, 0.870802, 0, -0.870802, 0.491634, 0, 4.23531, 0)
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.939585, 0.342315, 0, -0.342315, 0.939585, 0.0648322, 1.88407, 8.40516)
+fov = 90.0

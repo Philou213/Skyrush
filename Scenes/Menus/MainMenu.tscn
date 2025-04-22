@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://iiopsl2jnac1"]
+[gd_scene load_steps=12 format=3 uid="uid://iiopsl2jnac1"]
 
 [ext_resource type="Script" uid="uid://cjuc2dfka70wo" path="res://Scripts/Menu/main_menu.gd" id="1_2asjq"]
 [ext_resource type="Script" uid="uid://77yqma3trt6b" path="res://Scripts/UI/floating_ui.gd" id="2_y3dni"]
@@ -7,13 +7,43 @@
 [ext_resource type="Script" uid="uid://r60cxoeotyb7" path="res://Scripts/Buttons/credits_btn.gd" id="5_tryhm"]
 [ext_resource type="Script" uid="uid://c7x2whoft14is" path="res://Scripts/Buttons/settings_btn.gd" id="6_7art6"]
 [ext_resource type="Script" uid="uid://dogj8vvct4ir8" path="res://Scripts/Buttons/exit_btn.gd" id="6_xfefy"]
-[ext_resource type="LabelSettings" uid="uid://cw355ejs16c6d" path="res://Assets/Fonts/label_settings.tres" id="8_pbd8g"]
+[ext_resource type="PackedScene" uid="uid://btces1176rfxc" path="res://Scenes/Levels/RotatingPlane.tscn" id="9_7as8u"]
+[ext_resource type="FontFile" uid="uid://b51e4e1htly8h" path="res://Assets/Fonts/PressStart2P-Regular.ttf" id="9_ts2fx"]
 
 [sub_resource type="GDScript" id="GDScript_7as8u"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_8w8b8"]
+font = ExtResource("9_ts2fx")
+font_size = 84
+outline_size = 20
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 5
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(2, 2)
 
 [node name="MainMenu" type="Node2D"]
 z_index = 15
 script = ExtResource("1_2asjq")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -1293.0
+offset_top = -719.0
+offset_right = 1307.0
+offset_bottom = 721.0
+color = Color(0.286275, 0.498039, 0.988235, 1)
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="."]
+offset_left = -82.0
+offset_top = -273.0
+offset_right = 1918.0
+offset_bottom = 927.0
+
+[node name="SubViewport" type="SubViewport" parent="SubViewportContainer"]
+handle_input_locally = false
+size = Vector2i(1200, 800)
+render_target_update_mode = 4
+
+[node name="RotatingPlane" parent="SubViewportContainer/SubViewport" instance=ExtResource("9_7as8u")]
 
 [node name="Camera2D" type="Camera2D" parent="."]
 
@@ -24,7 +54,9 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
+offset_left = -753.0
 offset_top = 124.0
+offset_right = -753.0
 offset_bottom = 124.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -39,10 +71,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -203.502
-offset_top = 53.0132
-offset_right = 6.4977
-offset_bottom = 323.013
+offset_left = -124.838
+offset_top = 29.6418
+offset_right = 85.1621
+offset_bottom = 299.642
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(2, 2)
@@ -138,17 +170,17 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 87.6778
-offset_top = -10.1118
-offset_right = 606.678
-offset_bottom = 9.88825
+offset_left = 29.9143
+offset_top = -63.315
+offset_right = 869.914
+offset_bottom = 56.685
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(1.5, 1.5)
 pivot_offset = Vector2(260.379, 8.63953)
 theme_override_font_sizes/font_size = 0
 text = "SkyRush"
-label_settings = ExtResource("8_pbd8g")
+label_settings = SubResource("LabelSettings_8w8b8")
 horizontal_alignment = 1
 vertical_alignment = 1
 
