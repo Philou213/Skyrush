@@ -89,8 +89,8 @@ horizontal_speed = 0.25
 
 [node name="Play" parent="MainMenu/VBoxContainer/CenterContainer" instance=ExtResource("4_mxlt2")]
 layout_mode = 1
-offset_left = -171.0
-offset_right = 171.0
+offset_left = -169.984
+offset_right = 172.016
 pivot_offset = Vector2(170.43, 21.6613)
 script = ExtResource("4_q0me5")
 
