@@ -1,10 +1,11 @@
-[gd_scene load_steps=9 format=3 uid="uid://d4c6wvvouisvo"]
+[gd_scene load_steps=10 format=3 uid="uid://d4c6wvvouisvo"]
 
 [ext_resource type="PackedScene" uid="uid://b5dqpgdoeb6x" path="res://Scenes/Menus/Buttons/Button.tscn" id="1_md0eo"]
 [ext_resource type="Script" uid="uid://77yqma3trt6b" path="res://Scripts/UI/floating_ui.gd" id="1_ofcua"]
 [ext_resource type="FontFile" uid="uid://b51e4e1htly8h" path="res://Assets/Fonts/PressStart2P-Regular.ttf" id="1_wxuvo"]
 [ext_resource type="Script" uid="uid://d1kjtblntufhq" path="res://Scripts/Buttons/back_btn.gd" id="2_wxuvo"]
 [ext_resource type="Script" uid="uid://dfrwcyjo6iw7g" path="res://Scripts/UI/timePlayedLabel.gd" id="3_al6ys"]
+[ext_resource type="Texture2D" uid="uid://d0yjfax7sufcr" path="res://Assets/SkyBackground.png" id="6_er2fa"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_4dtux"]
 font = ExtResource("1_wxuvo")
@@ -93,11 +94,11 @@ offset_bottom = 18.5
 text = "Revenir au menu"
 label_settings = SubResource("LabelSettings_ofcua")
 
-[node name="ColorRect" type="ColorRect" parent="."]
-offset_left = -16.0
-offset_top = 9.0
-offset_right = 2584.0
-offset_bottom = 1449.0
-color = Color(0.286275, 0.498039, 0.988235, 1)
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_left = -3.0
+offset_top = -3.0
+offset_right = 2597.0
+offset_bottom = 1437.0
+texture = ExtResource("6_er2fa")
 
 [editable path="CanvasLayer/Control2/Play"]

@@ -5,7 +5,7 @@
 
 [sub_resource type="Environment" id="Environment_8nmrt"]
 background_mode = 1
-background_color = Color(0.286424, 0.49802, 0.98962, 1)
+background_color = Color(0.27021, 0.550507, 0.827627, 1)
 
 [node name="RotatingPlane" type="Node3D"]
 script = ExtResource("1_8nmrt")
