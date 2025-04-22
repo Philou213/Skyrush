@@ -12,10 +12,12 @@ var use_gamepad := false
 var current_speed: float
 var target_speed: float
 var is_plane_flying : bool = false
+var accelerometer_offset : Vector3 = Vector3.ZERO
 
 func _ready() -> void:
 	if !OS.has_feature("mobile"):
 		use_gamepad = true
+		accelerometer_offset = Input.get_accelerometer()
 	current_speed = normal_speed
 	target_speed = normal_speed
 
@@ -83,14 +85,14 @@ func apply_rotation(delta: float):
 			Input.get_joy_axis(0, JOY_AXIS_LEFT_Y)
 		)
 	else:
-		input_vector = Input.get_accelerometer()
+		input_vector = (Input.get_accelerometer() - accelerometer_offset) * 0.5
 
 	var roll_input = input_vector.x
 	var pitch_input = input_vector.z
 
 	# Apply pitch (nose up/down)
 	if abs(pitch_input) > threshold:
-		rotate_object_local(Vector3(1, 0, 0), pitch_input * rotation_speed * delta)
+		rotate_object_local(Vector3(1, 0, 0), -pitch_input * rotation_speed * delta)
 
 	# Apply roll (banking)
 	if abs(roll_input) > threshold:
