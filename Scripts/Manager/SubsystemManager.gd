@@ -10,6 +10,7 @@ static var settings_manager: SettingsManager
 static var config_file_manager: ConfigFileManager
 static var hud_manager : HudManager
 static var cursor_manager : CursorManager
+static var time_in_race : float = 0
 
 func _initialize() -> void:
 	get_cursor_manager().init_mouse_cursors()

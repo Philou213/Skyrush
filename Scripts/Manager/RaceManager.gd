@@ -31,12 +31,14 @@ func _on_checkpoint_passed(index: int):
 	if index == next_checkpoint_index:
 		print("Checkpoint ", index, " passed!")
 		_trigger_checkpoint_effect(index)
+		_trigger_next_checkpoint_effect(index + 1)
 		next_checkpoint_index += 1
 		_update_ui()
 
 		if next_checkpoint_index == total_checkpoints:
 			print("Race complete!")
 			race_started = false
+			SubSystemManager.time_in_race = race_time
 			SubSystemManager.get_scene_manager().load_end_game()
 	else:
 		print("Wrong checkpoint or out of order.")
@@ -54,6 +56,11 @@ func _trigger_checkpoint_effect(index: int):
 	var checkpoint = get_node("Checkpoints").get_child(index)
 	if checkpoint.has_method("_trigger_effects"):
 		checkpoint._trigger_effects()
+		
+func _trigger_next_checkpoint_effect(index: int):
+	var checkpoint = get_node("Checkpoints").get_child(index)
+	if checkpoint != null and checkpoint.has_method("_trigger_next_checkpoint"):
+		checkpoint._trigger_next_checkpoint()
 
 
 func _on_timer_timeout() -> void:
@@ -65,6 +72,7 @@ func _on_timer_timeout() -> void:
 			race_started = true
 			_update_ui()
 			emit_signal("game_start")
+			_trigger_next_checkpoint_effect(0)
 		var text : String = StartTexts[StartTextIndex]
 		StartTextIndex += 1
 		_update_start_label(text)

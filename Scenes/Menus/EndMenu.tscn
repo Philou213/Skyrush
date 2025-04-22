@@ -1,13 +1,20 @@
-[gd_scene load_steps=7 format=3 uid="uid://d4c6wvvouisvo"]
+[gd_scene load_steps=9 format=3 uid="uid://d4c6wvvouisvo"]
 
 [ext_resource type="PackedScene" uid="uid://b5dqpgdoeb6x" path="res://Scenes/Menus/Buttons/Button.tscn" id="1_md0eo"]
 [ext_resource type="Script" uid="uid://77yqma3trt6b" path="res://Scripts/UI/floating_ui.gd" id="1_ofcua"]
 [ext_resource type="FontFile" uid="uid://b51e4e1htly8h" path="res://Assets/Fonts/PressStart2P-Regular.ttf" id="1_wxuvo"]
 [ext_resource type="Script" uid="uid://d1kjtblntufhq" path="res://Scripts/Buttons/back_btn.gd" id="2_wxuvo"]
+[ext_resource type="Script" uid="uid://dfrwcyjo6iw7g" path="res://Scripts/UI/timePlayedLabel.gd" id="3_al6ys"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_4dtux"]
 font = ExtResource("1_wxuvo")
 font_size = 84
+outline_size = 30
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_al6ys"]
+font = ExtResource("1_wxuvo")
+font_size = 64
 outline_size = 30
 outline_color = Color(0, 0, 0, 1)
 
@@ -32,6 +39,7 @@ offset_bottom = 40.0
 script = ExtResource("1_ofcua")
 
 [node name="Label" type="Label" parent="CanvasLayer/Control"]
+layout_mode = 0
 offset_left = 636.0
 offset_top = 417.0
 offset_right = 1896.0
@@ -39,6 +47,27 @@ offset_bottom = 501.0
 size_flags_horizontal = 4
 text = "NIVEAU COMPLÉTÉ"
 label_settings = SubResource("LabelSettings_4dtux")
+
+[node name="Control" type="Control" parent="CanvasLayer/Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 1175.0
+offset_top = 560.0
+offset_right = 1215.0
+offset_bottom = 600.0
+script = ExtResource("1_ofcua")
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/Control"]
+layout_mode = 0
+offset_left = -552.0
+offset_top = 8.0
+offset_right = 708.0
+offset_bottom = 92.0
+size_flags_horizontal = 4
+text = "Time"
+label_settings = SubResource("LabelSettings_al6ys")
+horizontal_alignment = 1
+script = ExtResource("3_al6ys")
 
 [node name="Control2" type="Control" parent="CanvasLayer"]
 layout_mode = 3
