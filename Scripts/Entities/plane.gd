@@ -11,6 +11,7 @@ class_name PlaneObject
 var use_gamepad := false
 var current_speed: float
 var target_speed: float
+var is_plane_flying : bool = false
 
 func _ready() -> void:
 	if !OS.has_feature("mobile"):
@@ -19,10 +20,11 @@ func _ready() -> void:
 	target_speed = normal_speed
 
 func _process(delta: float) -> void:
-	handle_input()
-	update_speed(delta)
-	move_forward(delta)
-	apply_rotation(delta)
+	if is_plane_flying :
+		handle_input()
+		update_speed(delta)
+		move_forward(delta)
+		apply_rotation(delta)
 
 func _input(event: InputEvent) -> void:
 	if use_gamepad:
@@ -98,3 +100,7 @@ func apply_rotation(delta: float):
 	var bank_strength = transform.basis.x.y  # how tilted the wings are
 	if abs(bank_strength) > 0.01:
 		rotate_y(-bank_strength * rotation_speed * delta)
+
+
+func _on_race_manager_game_start() -> void:
+	is_plane_flying = true
