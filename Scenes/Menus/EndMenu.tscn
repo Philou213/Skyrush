@@ -5,7 +5,7 @@
 [ext_resource type="FontFile" uid="uid://b51e4e1htly8h" path="res://Assets/Fonts/PressStart2P-Regular.ttf" id="1_wxuvo"]
 [ext_resource type="Script" uid="uid://d1kjtblntufhq" path="res://Scripts/Buttons/back_btn.gd" id="2_wxuvo"]
 [ext_resource type="Script" uid="uid://dfrwcyjo6iw7g" path="res://Scripts/UI/timePlayedLabel.gd" id="3_al6ys"]
-[ext_resource type="Texture2D" uid="uid://d0yjfax7sufcr" path="res://Assets/SkyBackground.png" id="6_er2fa"]
+[ext_resource type="Texture2D" uid="uid://d0yjfax7sufcr" path="res://Assets/Sprites/MainMenu/SkyBackground.png" id="6_er2fa"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_4dtux"]
 font = ExtResource("1_wxuvo")

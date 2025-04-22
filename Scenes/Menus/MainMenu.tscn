@@ -1,7 +1,7 @@
 [gd_scene load_steps=13 format=3 uid="uid://iiopsl2jnac1"]
 
 [ext_resource type="Script" uid="uid://cjuc2dfka70wo" path="res://Scripts/Menu/main_menu.gd" id="1_2asjq"]
-[ext_resource type="Texture2D" uid="uid://d0yjfax7sufcr" path="res://Assets/SkyBackground.png" id="2_ts2fx"]
+[ext_resource type="Texture2D" uid="uid://d0yjfax7sufcr" path="res://Assets/Sprites/MainMenu/SkyBackground.png" id="2_ts2fx"]
 [ext_resource type="Script" uid="uid://77yqma3trt6b" path="res://Scripts/UI/floating_ui.gd" id="2_y3dni"]
 [ext_resource type="PackedScene" uid="uid://b5dqpgdoeb6x" path="res://Scenes/Menus/Buttons/Button.tscn" id="4_mxlt2"]
 [ext_resource type="Script" uid="uid://b1iijtomtntfe" path="res://Scripts/Buttons/play_btn.gd" id="4_q0me5"]

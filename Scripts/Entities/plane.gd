@@ -17,7 +17,7 @@ var accelerometer_offset : Vector3 = Vector3.ZERO
 func _ready() -> void:
 	if !OS.has_feature("mobile"):
 		use_gamepad = true
-		accelerometer_offset = Input.get_accelerometer()
+	else : accelerometer_offset = Input.get_accelerometer()
 	current_speed = normal_speed
 	target_speed = normal_speed
 

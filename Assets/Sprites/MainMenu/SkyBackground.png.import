@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d0yjfax7sufcr"
-path.s3tc="res://.godot/imported/SkyBackground.png-787c9d316993695a7235fa92f711841c.s3tc.ctex"
-path.etc2="res://.godot/imported/SkyBackground.png-787c9d316993695a7235fa92f711841c.etc2.ctex"
+path.s3tc="res://.godot/imported/SkyBackground.png-3a7421026064cb34de852a4227788b33.s3tc.ctex"
+path.etc2="res://.godot/imported/SkyBackground.png-3a7421026064cb34de852a4227788b33.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/SkyBackground.png"
-dest_files=["res://.godot/imported/SkyBackground.png-787c9d316993695a7235fa92f711841c.s3tc.ctex", "res://.godot/imported/SkyBackground.png-787c9d316993695a7235fa92f711841c.etc2.ctex"]
+source_file="res://Assets/Sprites/MainMenu/SkyBackground.png"
+dest_files=["res://.godot/imported/SkyBackground.png-3a7421026064cb34de852a4227788b33.s3tc.ctex", "res://.godot/imported/SkyBackground.png-3a7421026064cb34de852a4227788b33.etc2.ctex"]
 
 [params]
 
